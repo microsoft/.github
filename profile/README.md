@@ -5,7 +5,7 @@
 Right now, open communities are building amazing software together, and there are excellent "good first issue" opportunities, if you're looking to get involved.
 
 * [Explore featured projects](https://opensource.microsoft.com/projects/)
-* [Explore open source jobs at Microsoft](https://careers.microsoft.com/us/en/search-results?keywords=open%20source)
+* [Explore open source jobs at Microsoft](https://apply.careers.microsoft.com/careers?query=open+source/)
 * [Apply for Azure credits for open source projects](https://opensource.microsoft.com/azure-credits)
 * Use [repository issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)
 and not [opensource@microsoft.com](mailto:opensource@microsoft.com) to ask questions specific to an individual Microsoft
