@@ -24,6 +24,7 @@ configuration:
       bypassUsers:
          - acomghbot
          - ActivityWatchBot
+         - agent-space-coreai[bot]
          - agentoffline-bot
          - akri-bot
          - ALGitHubBot
